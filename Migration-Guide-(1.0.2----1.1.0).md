@@ -1,5 +1,3 @@
-# Migration Guide (1.0.2 -> 1.1.0)
-
 In order to optimize this script, the config has been totally revamped for 1.1.0.
 
 This means that configs from 1.0.2 and lower will **NOT** work on 1.1.0+ versions.
